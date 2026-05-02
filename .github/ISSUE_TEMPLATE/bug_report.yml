@@ -12,6 +12,7 @@ body:
         - Hetzy
         - Linny
         - Pedalmania
+        - Vultry
         - Other
     validations:
       required: true

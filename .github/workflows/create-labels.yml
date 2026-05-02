@@ -1,0 +1,20 @@
+name: Create labels
+
+on:
+  workflow_dispatch:
+
+jobs:
+  create-labels:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Create app labels
+        run: |
+          for label in "droppy:Droppy app" "hetzy:Hetzy app" "linny:Linny app" "pedalmania:Pedalmania app" "vultry:Vultry app" "bug:Bug report" "enhancement:Feature request"; do
+            IFS=':' read -r name desc <<< "$label"
+            echo "Creating label: $name"
+            gh label create "$name" --description "$desc" --repo "$GITHUB_REPOSITORY" 2>/dev/null || echo "Label '$name' may already exist"
+          done
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}

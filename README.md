@@ -10,6 +10,7 @@ Central hub for issues, feature requests, and community discussions across all K
 | **Hetzy** | [Open an issue](https://github.com/ko-wal-ski/issues/issues?q=is%3Aissue+label%3Ahetzy) | [Discuss](https://github.com/ko-wal-ski/issues/discussions/categories/hetzy) |
 | **Linny** | [Open an issue](https://github.com/ko-wal-ski/issues/issues?q=is%3Aissue+label%3Alinny) | [Discuss](https://github.com/ko-wal-ski/issues/discussions/categories/linny) |
 | **Pedalmania** | [Open an issue](https://github.com/ko-wal-ski/issues/issues?q=is%3Aissue+label%3Apedalmania) | [Discuss](https://github.com/ko-wal-ski/issues/discussions/categories/pedalmania) |
+| **Vultry** | [Open an issue](https://github.com/ko-wal-ski/issues/issues?q=is%3Aissue+label%3Avultry) | [Discuss](https://github.com/ko-wal-ski/issues/discussions/categories/vultry) |
 
 ## Get Involved
 
