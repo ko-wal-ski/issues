@@ -1,0 +1,17 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Discussions
+    url: https://github.com/ko-wal-ski/issues/discussions
+    about: Ask questions, share ideas, and chat with the community
+  - name: Droppy
+    url: https://github.com/ko-wal-ski/issues/discussions/categories/droppy
+    about: Discussions about the Droppy app
+  - name: Hetzy
+    url: https://github.com/ko-wal-ski/issues/discussions/categories/hetzy
+    about: Discussions about the Hetzy app
+  - name: Linny
+    url: https://github.com/ko-wal-ski/issues/discussions/categories/linny
+    about: Discussions about the Linny app
+  - name: Pedalmania
+    url: https://github.com/ko-wal-ski/issues/discussions/categories/pedalmania
+    about: Discussions about the Pedalmania game
